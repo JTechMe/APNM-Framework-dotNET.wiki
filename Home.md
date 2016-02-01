@@ -2,7 +2,7 @@
 Learn everything you can about APNM!
 ## Getting Started: Learning APNM
 * [Get to know APNM](https://github.com/JTechMe/APNM-Framework/wiki/Get-to-know-APNM)
-* Learn the basics
+* [Learn the basics](https://github.com/JTechMe/APNM-Framework/wiki/Learn-the-basics)
 * History of APNM
 
 ## Getting Started: Using APNM
