@@ -8,7 +8,7 @@ Learn everything you can about APNM!
 ## Getting Started: Using APNM
 ### APNM.NET
 * [Getting the runtime](https://github.com/JTechMe/APNM-Framework/wiki/Getting-the-runtime)
-* Adding to a Project
+* [Adding to a Project](https://github.com/JTechMe/APNM-Framework/wiki/Adding-to-a-Project)
 * Using APNM.NET
  1. Adding the Plugin Interface
  2. Creating the manifest
