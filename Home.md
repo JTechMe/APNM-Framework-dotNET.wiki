@@ -14,8 +14,8 @@ Learn everything you can about APNM!
  2. [Creating the manifest](https://github.com/JTechMe/APNM-Framework/wiki/Creating-the-manifest)
  3. Making the Plugin Directory
 
-## Getting Started: [Developing APNM](https://github.com/JTechMe/APNM-Framework/wiki/Getting-Started:-Developing-APNM.NET)
-### APNM.NET
+## Getting Started: Developing APNM
+### [APNM.NET](https://github.com/JTechMe/APNM-Framework/wiki/Getting-Started:-Developing-APNM.NET)
 * [Getting the Source](https://github.com/JTechMe/APNM-Framework/wiki/Getting-Started:-Developing-APNM.NET#getting-the-source)
 * [Editing the Source](https://github.com/JTechMe/APNM-Framework/wiki/Getting-Started:-Developing-APNM.NET#editing-the-source)
 * [Building the Runtime](https://github.com/JTechMe/APNM-Framework/wiki/Getting-Started:-Developing-APNM.NET#building-the-source)
