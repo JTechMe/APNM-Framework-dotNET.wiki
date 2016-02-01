@@ -17,6 +17,6 @@ Learn everything you can about APNM!
 ## Getting Started: Developing APNM
 ### APNM.NET
 * Getting the Source
-* Editing the Source
+* [Editing the Source](https://github.com/JTechMe/APNM-Framework/wiki/Getting-Started:-Developing-APNM.NET#editing-the-source)
 * Building the Runtime
 * Publishing your Edits
