@@ -1,6 +1,11 @@
 # APNM.NET How-To
-The official instruction guide for [Editing](https://github.com/JTechMe/APNM-Framework/blob/master/APNM.NET%20How-To.md#editing-the-source), [Building](https://github.com/JTechMe/APNM-Framework/blob/master/APNM.NET%20How-To.md#building-the-source) and [Using](https://github.com/JTechMe/APNM-Framework/blob/master/APNM.NET%20How-To.md#using-apnmnet) the APNM.NET plugin project.
-#![](ic_launcher.png)
+The official instruction guide for [Getting the Source](https://github.com/JTechMe/APNM-Framework/wiki/Getting-Started:-Developing-APNM.NET#getting-the-source), [Editing](https://github.com/JTechMe/APNM-Framework/wiki/Getting-Started:-Developing-APNM.NET#editing-the-source), [Building](https://github.com/JTechMe/APNM-Framework/wiki/Getting-Started:-Developing-APNM.NET#building-the-source) and [Using](https://github.com/JTechMe/APNM-Framework/wiki/Getting-Started:-Developing-APNM.NET#using-apnmnet) the APNM.NET plugin project.
+#![](https://github.com/JTechMe/APNM-Framework/blob/master/ic_launcher.png)
+## Getting the Source
+### Cloning from GitHub
+Open your git shell and type `git clone https://github.com/JTechMe/APNM-Framework.git`
+### Download Zip
+You can also download the zip file containing the source by clicking the **Download Zip** button on the GitHub page for the APNM source, or navigate to https://github.com/JTechMe/APNM-Framework/archive/master.zip
 ## Editing the Source
 ### Prerequisites
 To edit the source code for the APNM.NET Framework you will need the following;
